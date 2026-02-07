@@ -8,4 +8,4 @@ Projeyi lokalinizde çalıştırmak için aşağıdaki adımları izleyebilirsin
 
 1. Repoyu klonlayın:
    ```bash
-   git clone [BURAYA_REPO_LINKINIZI_YAZACAKSINIZ]
+   git clone https://github.com/EmreDzc/mini_task_tracker.git
